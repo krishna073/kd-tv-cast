@@ -4,7 +4,7 @@
 
 KD TV CAST is a small Android app made for a phone and an Android TV on the same Wi-Fi. Play live IPTV channels, videos from your phone, or a direct video link on the TV — or watch on the phone itself.
 
-> Current version: **4.0-light** · APK size: **~1.76 MB** · Android 7.0+
+> Current version: **4.1-light** · APK size: **~1.76 MB** · Android 7.0+
 
 ---
 
@@ -39,7 +39,9 @@ KD TV CAST is a small Android app made for a phone and an Android TV on the same
 - Splash screen with KD logo
 - Only three sections: **Live · Cast · Settings**
 - Selectable on-video clock styles (default: yellow time + date, no background box), or Off
-- Dark emerald TV idle screen with clock, date and QR code
+- Phone themes: Current, Black Gold and Midnight Navy — each in Light and Dark
+- TV home style from the phone: Dark Emerald, Black Gold or Midnight Navy, with KD TV CAST or সাতকানিয়া স্বর্ণরুপ title (6 styles)
+- Dark TV idle screen with clock, date and QR code
 
 ### TV side
 - Very light TV receiver, made for low-RAM Android TVs (tested target: Walton Android 7.0, 1GB RAM)
