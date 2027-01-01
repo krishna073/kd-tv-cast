@@ -4,14 +4,14 @@
 
 KD TV CAST is a small Android app made for a phone and an Android TV on the same Wi-Fi. Play live IPTV channels, videos from your phone, or a direct video link on the TV — or watch on the phone itself.
 
-> Current version: **2.6-light** · APK size: **~1.8 MB** · Android 7.0+
+> Current version: **4.0-light** · APK size: **~1.76 MB** · Android 7.0+
 
 ---
 
 ## Features
 
 ### Live TV
-- Import your own `.m3u` playlist
+- Import your own `.m3u` playlist file
 - Channel logos, search and group filters
 - Favourites and Recent channels
 - Continue card for the last watched channel
@@ -24,17 +24,31 @@ KD TV CAST is a small Android app made for a phone and an Android TV on the same
 - Play on TV, Phone, or Both
 - Quality cap: Max 720p / Max 480p (gentle cap, no forced transcoding)
 - Honest quality display: actual resolution and source maximum
+- **Send APK to TV** — install an app on the TV from your phone
+- **Send file to TV** — any file goes to the TV's Download folder
+- **TV files** — see and delete files in the TV's Download folder from the phone
+
+### Websites
+- **TorongoPlus** tile: watch on the phone, or open it on the TV
+- **Add website**: save your own website links and open them on the phone or TV
+- Note: on the old Walton Android 7.0 TV used for testing, TorongoPlus stays blank on the TV (its browser part is too old for the site) — it works on the phone, and the TV option is kept for a newer TV
 
 ### Design
 - Clean white premium design with Manrope font
 - Dark mode switch
 - Splash screen with KD logo
 - Only three sections: **Live · Cast · Settings**
+- Selectable on-video clock styles (default: yellow time + date, no background box), or Off
+- Dark emerald TV idle screen with clock, date and QR code
 
 ### TV side
 - Very light TV receiver, made for low-RAM Android TVs (tested target: Walton Android 7.0, 1GB RAM)
 - Self-update: send the new version from phone to TV over Wi-Fi
 - Playback continues with the phone locked
+
+### Updates
+- The phone app checks GitHub for a new version every time it opens
+- Tap **Update now** to install; the TV still updates through the phone
 
 ---
 
